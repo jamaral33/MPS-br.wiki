@@ -1,3 +1,3 @@
-# base técnica
+# Base técnica
 
 O MPS-BR-SW é baseado em 3 normas técnicas: IEC 12.207 define o ciclo de vida do software, descrevendo processos, atividades, tarefas e resultados esperados em cada fase do desenvolvimento; ISO/IEC 33000 que oferece um modelo para avaliar a maturidade de processos, determinando como caracterizar e medir o desempenho dos processos em diferentes níveis; CMMI-DEV (Capability Maturity Model Integration) é um modelo que reúne boas práticas de desenvolvimento de software, suas práticas podem ser integradas ou migradas entre os dois modelos com facilidade.
